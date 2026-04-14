@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Spring Festival Registration</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-dim": "#b92902",
+                        "surface-dim": "#ffcb8b",
+                        "outline": "#96703d",
+                        "inverse-on-surface": "#c0955f",
+                        "surface-container-low": "#ffeedd",
+                        "on-secondary-fixed-variant": "#5b5b5f",
+                        "surface-tint": "#894d00",
+                        "primary-dim": "#784200",
+                        "primary": "#894d00",
+                        "on-error-container": "#520c00",
+                        "primary-container": "#fd9412",
+                        "inverse-primary": "#fd9412",
+                        "secondary": "#5b5b5f",
+                        "surface-container-high": "#ffddb6",
+                        "on-secondary-container": "#515155",
+                        "on-tertiary-fixed-variant": "#685700",
+                        "on-tertiary-fixed": "#473b00",
+                        "primary-fixed": "#fd9412",
+                        "on-background": "#442900",
+                        "secondary-dim": "#4f4f53",
+                        "on-secondary-fixed": "#3e3f42",
+                        "inverse-surface": "#180b00",
+                        "tertiary-container": "#fedb42",
+                        "tertiary-fixed": "#fedb42",
+                        "on-primary-container": "#482600",
+                        "secondary-fixed-dim": "#d5d4d8",
+                        "secondary-fixed": "#e3e2e6",
+                        "on-tertiary": "#fff2cc",
+                        "on-tertiary-container": "#5d4d00",
+                        "surface-container": "#ffe4c6",
+                        "tertiary-dim": "#5e4f00",
+                        "surface-container-highest": "#ffd6a5",
+                        "on-secondary": "#f3f2f6",
+                        "on-primary-fixed": "#231000",
+                        "secondary-container": "#e3e2e6",
+                        "on-error": "#ffefec",
+                        "surface-bright": "#fff5ec",
+                        "primary-fixed-dim": "#eb8800",
+                        "outline-variant": "#d2a56d",
+                        "on-primary": "#fff0e6",
+                        "tertiary-fixed-dim": "#efcd34",
+                        "error": "#b02500",
+                        "on-surface-variant": "#785525",
+                        "surface": "#fff5ec",
+                        "on-surface": "#442900",
+                        "error-container": "#f95630",
+                        "tertiary": "#6c5a00",
+                        "background": "#fff5ec",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#ffd6a5",
+                        "on-primary-fixed-variant": "#552e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .festival-pattern {
+            background-color: #fff5ec;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23fd9412' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background font-body text-on-background selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col festival-pattern">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#ffeedd] dark:bg-stone-900 shadow-[0_12px_24px_0_rgba(68,41,0,0.05)]">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#894d00] dark:text-[#fd9412] hover:opacity-80 transition-opacity scale-95 active:duration-150" style="">
+<span class="material-symbols-outlined" style="">menu</span>
+</button>
+<h1 class="text-2xl font-extrabold text-[#894d00] dark:text-[#fd9412] font-headline tracking-tight" style="">UniSync</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border-2 border-primary-container">
+<img alt="Student Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling college student with glasses in a warm sunlit library environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX_QZitX5dVI9IJ5N9lokNMIMLs-aStCQICNhigxcb7uMYMpRxzI_3y5rm3jCs3TyiNEWxBmNoN3RK-mSR53nndrGY2LoZsjKa6ROFXK-0JBXR1BwuE6vC7nU1cDn4Jeni8Zk5mEFndhnjrObsTJzIqdcc711agEnpE3YqSpJmBJ_R6EimBCpaE0lebSpaxLo5K4Gq3eRaA2CTgJ8_shZkVfcWX5I3h7aJQsE8jIZ7DLd4ZkgxcXNPLkQGWi6DWZ3Hxmnf-qbsvPOy" style=""/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center px-6 py-12 relative overflow-hidden">
+<!-- Subtle Kinetic Elements -->
+<div class="absolute top-10 right-[10%] w-32 h-32 bg-primary-container/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-10 left-[10%] w-48 h-48 bg-tertiary-container/10 rounded-full blur-3xl"></div>
+<!-- Registration Card -->
+<div class="w-full max-w-xl bg-surface-container-lowest rounded-xl shadow-[0_12px_24px_0_rgba(68,41,0,0.05)] overflow-hidden relative border border-outline-variant/10">
+<!-- Asymmetric Header Accent -->
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-container/20 rounded-bl-full -mr-8 -mt-8"></div>
+<div class="p-8 md:p-12 relative">
+<header class="mb-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-8 h-[2px] bg-primary"></span>
+<span class="text-primary font-bold tracking-widest text-xs uppercase font-label" style="">Spring 2024</span>
+</div>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-background tracking-tight leading-none mb-4" style="">
+                        Spring Festival <br/><span class="text-primary-fixed-dim" style="">Registration</span>
+</h2>
+<p class="text-on-surface-variant font-medium leading-relaxed max-w-md" style="">
+                        Join your fellow students for the most anticipated annual campus celebration. Fill in your details below to secure your festival pass.
+                    </p>
+</header>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Full Name -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold font-label text-on-surface px-1" for="name" style="">Full Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3.5 text-on-surface placeholder:text-on-surface-variant/50 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" id="name" placeholder="Alex Johnson" type="text"/>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold font-label text-on-surface px-1" for="email" style="">Email</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3.5 text-on-surface placeholder:text-on-surface-variant/50 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" id="email" placeholder="alex.j@university.edu" type="email"/>
+</div>
+<!-- Department -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold font-label text-on-surface px-1" for="dept" style="">Department</label>
+<select class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3.5 text-on-surface focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all appearance-none" id="dept">
+<option>Computer Science</option>
+<option>Engineering</option>
+<option>Fine Arts</option>
+<option>Business School</option>
+<option>Natural Sciences</option>
+</select>
+</div>
+<!-- Year -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold font-label text-on-surface px-1" for="year" style="">Year</label>
+<div class="grid grid-cols-4 gap-2">
+<button class="py-3 rounded-xl bg-primary text-white font-bold font-label text-xs transition-all" style="" type="button">1ST</button>
+<button class="py-3 rounded-xl bg-surface-container-low text-on-surface font-bold font-label text-xs hover:bg-surface-container-high transition-all" style="" type="button">2ND</button>
+<button class="py-3 rounded-xl bg-surface-container-low text-on-surface font-bold font-label text-xs hover:bg-surface-container-high transition-all" style="" type="button">3RD</button>
+<button class="py-3 rounded-xl bg-surface-container-low text-on-surface font-bold font-label text-xs hover:bg-surface-container-high transition-all" style="" type="button">4TH</button>
+</div>
+</div>
+</div>
+<!-- Terms -->
+<div class="flex items-start gap-3 pt-2">
+<div class="mt-1">
+<input class="rounded-md border-outline-variant/30 text-primary focus:ring-primary/30 w-5 h-5" id="terms" type="checkbox"/>
+</div>
+<label class="text-xs text-on-surface-variant font-medium leading-normal" for="terms" style="">
+                            I agree to follow the university's code of conduct during the festival and understand that this pass is non-transferable.
+                        </label>
+</div>
+<!-- Action -->
+<div class="pt-4">
+<button class="w-full py-4 rounded-full bg-gradient-to-br from-primary-dim to-primary-fixed text-white font-headline font-extrabold text-lg tracking-tight shadow-[0_12px_24px_0_rgba(253,148,18,0.2)] hover:scale-[1.02] active:scale-95 transition-all" style="" type="submit">
+                            Register for Festival
+                        </button>
+</div>
+</form>
+<!-- Small Graphic Accent -->
+<div class="mt-12 flex justify-center opacity-20">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl" style="">celebration</span>
+<span class="material-symbols-outlined text-primary text-3xl" style="">park</span>
+<span class="material-symbols-outlined text-primary text-3xl" style="">music_note</span>
+<span class="material-symbols-outlined text-primary text-3xl" style="">local_activity</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+</body></html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UniSync - Sign In</title>
+<!-- Material Symbols Link -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#ffeedd",
+                        "surface-container": "#ffe4c6",
+                        "on-secondary": "#f3f2f6",
+                        "on-tertiary": "#fff2cc",
+                        "surface-bright": "#fff5ec",
+                        "surface-dim": "#ffcb8b",
+                        "on-primary-fixed-variant": "#552e00",
+                        "on-secondary-container": "#515155",
+                        "secondary": "#5b5b5f",
+                        "on-primary-container": "#482600",
+                        "tertiary-dim": "#5e4f00",
+                        "on-secondary-fixed": "#3e3f42",
+                        "inverse-primary": "#fd9412",
+                        "tertiary-fixed-dim": "#efcd34",
+                        "secondary-fixed-dim": "#d5d4d8",
+                        "primary-fixed": "#fd9412",
+                        "on-error": "#ffefec",
+                        "inverse-surface": "#180b00",
+                        "secondary-container": "#e3e2e6",
+                        "background": "#fff5ec",
+                        "primary-fixed-dim": "#eb8800",
+                        "outline-variant": "#d2a56d",
+                        "error-container": "#f95630",
+                        "outline": "#96703d",
+                        "tertiary-fixed": "#fedb42",
+                        "on-tertiary-fixed": "#473b00",
+                        "secondary-fixed": "#e3e2e6",
+                        "on-secondary-fixed-variant": "#5b5b5f",
+                        "on-primary-fixed": "#231000",
+                        "on-primary": "#fff0e6",
+                        "primary": "#894d00",
+                        "surface": "#fff5ec",
+                        "on-background": "#442900",
+                        "on-surface-variant": "#785525",
+                        "tertiary-container": "#fedb42",
+                        "on-tertiary-container": "#5d4d00",
+                        "surface-container-highest": "#ffd6a5",
+                        "on-error-container": "#520c00",
+                        "primary-dim": "#784200",
+                        "primary-container": "#fd9412",
+                        "on-surface": "#442900",
+                        "secondary-dim": "#4f4f53",
+                        "surface-container-lowest": "#ffffff",
+                        "error-dim": "#b92902",
+                        "error": "#b02500",
+                        "inverse-on-surface": "#c0955f",
+                        "surface-tint": "#894d00",
+                        "surface-variant": "#ffd6a5",
+                        "surface-container-high": "#ffddb6",
+                        "tertiary": "#6c5a00",
+                        "on-tertiary-fixed-variant": "#685700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #784200 0%, #fd9412 100%);
+        }
+        .frosted-panel {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background min-h-screen flex flex-col items-center justify-center p-6 selection:bg-primary-container selection:text-white">
+<!-- Brand Anchor: Suppressed Navigation (Transactional Screen Rule) -->
+<main class="w-full max-w-md flex flex-col gap-8">
+<!-- Logo & Header Section -->
+<div class="flex flex-col items-center text-center gap-3">
+<div class="w-16 h-16 rounded-3xl kinetic-gradient flex items-center justify-center shadow-2xl shadow-primary/20 transform rotate-3">
+<span class="material-symbols-outlined text-white text-4xl" data-icon="sync">sync</span>
+</div>
+<h1 class="font-headline text-4xl font-extrabold tracking-tight text-primary mt-4">UniSync</h1>
+<p class="text-on-surface-variant font-medium">Your campus life, perfectly synchronized.</p>
+</div>
+<!-- Login Card -->
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 shadow-[0_12px_40px_0_rgba(68,41,0,0.08)] border border-outline-variant/10">
+<div class="flex flex-col gap-6">
+<div class="space-y-1">
+<h2 class="font-headline text-2xl font-bold text-on-background">Sign in</h2>
+<p class="text-on-surface-variant text-sm">Welcome back! Please enter your details.</p>
+</div>
+<!-- Google Auth -->
+<button class="w-full flex items-center justify-center gap-3 bg-surface-container-low hover:bg-surface-container transition-colors py-4 px-6 rounded-full font-semibold text-on-surface transition-all active:scale-[0.98]">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+                    Continue with Google
+                </button>
+<div class="relative flex items-center justify-center py-2">
+<div class="absolute w-full border-t border-outline-variant/30"></div>
+<span class="relative bg-surface-container-lowest px-4 text-xs font-bold uppercase tracking-widest text-outline">or</span>
+</div>
+<!-- Form -->
+<form class="flex flex-col gap-5" onsubmit="return false;">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-on-surface ml-1" for="username">Email or Username</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors" data-icon="alternate_email">alternate_email</span>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 pl-12 pr-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline/60 text-on-surface" id="username" placeholder="alex.rivers@university.edu" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center ml-1">
+<label class="text-sm font-bold text-on-surface" for="password">Password</label>
+<a class="text-xs font-bold text-primary-fixed-dim hover:text-primary transition-colors" href="#">Forgot Password?</a>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline group-focus-within:text-primary transition-colors" data-icon="lock">lock</span>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 pl-12 pr-12 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all placeholder:text-outline/60 text-on-surface" id="password" placeholder="••••••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-3 ml-1 mt-1">
+<input class="w-5 h-5 rounded-md border-none bg-surface-container-low text-primary focus:ring-primary/20" id="remember" type="checkbox"/>
+<label class="text-sm font-medium text-on-surface-variant" for="remember">Remember me for 30 days</label>
+</div>
+<button class="w-full kinetic-gradient text-white py-5 rounded-full font-bold text-lg shadow-xl shadow-primary-container/20 hover:opacity-90 active:scale-[0.97] transition-all mt-2" type="submit">
+                        Sign In
+                    </button>
+</form>
+</div>
+</div>
+<!-- Footer -->
+<p class="text-center text-on-surface-variant font-medium">
+            Don't have an account? 
+            <a class="text-primary-fixed-dim font-bold hover:underline" href="#">Create Account</a>
+</p>
+</main>
+<!-- Aesthetic Decorative Elements (Asymmetric) -->
+<div class="fixed top-[10%] -left-20 w-64 h-64 bg-primary-container/10 rounded-full blur-[80px] -z-10"></div>
+<div class="fixed bottom-[10%] -right-20 w-80 h-80 bg-tertiary-container/20 rounded-full blur-[100px] -z-10"></div>
+<div class="fixed top-20 right-[5%] hidden lg:block -z-10">
+<div class="bg-surface-container-highest/30 backdrop-blur-md p-6 rounded-3xl border border-outline-variant/10 transform rotate-6 animate-pulse">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Student" data-alt="portrait of a confident smiling college student wearing casual clothes in a bright indoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUgkdPuQZ9-kMyOqq_cFV83pwH3iJG8F0eAWu0CSWEhNvI1nNTYNNrwneT6dvm_78whNoiAiaCNTziZ6OPol1PzbGzbyEPVrmwqTP0F4TF-YWaaMZ2nQIawYSMjkRQ88BeLYDokNrPlvs07Lr6uRzqe0dwJE3zP9BHwD44TBtG-J78Kd5h19LWmMqASFErPAIYV2QY4ro9vOFQzaf2V32d_NRj9ER1QVdI504sy-vZqwfjuVxhhHZfzQUHtqGM8wPzszSL1xkG7xje"/>
+</div>
+<div>
+<p class="text-xs font-bold text-primary">Next Class</p>
+<p class="text-sm font-bold text-on-surface">Data Structures @ 10:00 AM</p>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-20 left-[5%] hidden lg:block -z-10">
+<div class="bg-surface-container-highest/30 backdrop-blur-md p-6 rounded-3xl border border-outline-variant/10 transform -rotate-12">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-sm" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface-variant">Active Clubs</p>
+<p class="text-sm font-bold text-on-surface">12 Upcoming Events</p>
+</div>
+</div>
+</div>
+</div>
+</body></html>

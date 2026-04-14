@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#ffcb8b",
+                        "error": "#b02500",
+                        "secondary-container": "#e3e2e6",
+                        "primary-dim": "#784200",
+                        "on-tertiary-fixed-variant": "#685700",
+                        "on-primary-fixed": "#231000",
+                        "secondary-fixed-dim": "#d5d4d8",
+                        "outline": "#96703d",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#5b5b5f",
+                        "surface-container": "#ffe4c6",
+                        "on-primary": "#fff0e6",
+                        "tertiary-fixed": "#fedb42",
+                        "surface-container-highest": "#ffd6a5",
+                        "secondary-fixed": "#e3e2e6",
+                        "background": "#fff5ec",
+                        "on-tertiary-container": "#5d4d00",
+                        "secondary": "#5b5b5f",
+                        "on-secondary-container": "#515155",
+                        "on-error-container": "#520c00",
+                        "inverse-surface": "#180b00",
+                        "on-secondary": "#f3f2f6",
+                        "on-tertiary": "#fff2cc",
+                        "inverse-primary": "#fd9412",
+                        "inverse-on-surface": "#c0955f",
+                        "on-primary-container": "#482600",
+                        "primary-fixed": "#fd9412",
+                        "on-surface-variant": "#785525",
+                        "error-dim": "#b92902",
+                        "on-primary-fixed-variant": "#552e00",
+                        "surface-container-low": "#ffeedd",
+                        "on-tertiary-fixed": "#473b00",
+                        "on-error": "#ffefec",
+                        "secondary-dim": "#4f4f53",
+                        "on-surface": "#442900",
+                        "tertiary-fixed-dim": "#efcd34",
+                        "tertiary-dim": "#5e4f00",
+                        "on-background": "#442900",
+                        "surface": "#fff5ec",
+                        "surface-bright": "#fff5ec",
+                        "primary-container": "#fd9412",
+                        "tertiary-container": "#fedb42",
+                        "tertiary": "#6c5a00",
+                        "error-container": "#f95630",
+                        "surface-container-high": "#ffddb6",
+                        "outline-variant": "#d2a56d",
+                        "on-secondary-fixed": "#3e3f42",
+                        "primary-fixed-dim": "#eb8800",
+                        "primary": "#894d00",
+                        "surface-tint": "#894d00",
+                        "surface-variant": "#ffd6a5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 238, 221, 0.7);
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #fff5ec;
+            color: #442900;
+        }
+        h1, h2, h3 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32 overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#fff5ec] dark:bg-[#1a0f00] flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#894d00] active:scale-95 duration-200 hover:bg-[#ffeedd] rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-2xl font-extrabold text-[#894d00] dark:text-[#fd9412] tracking-tighter font-['Plus_Jakarta_Sans']">UniSync</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-[#894d00] active:scale-95 duration-200 hover:bg-[#ffeedd] rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto px-4 md:px-8 space-y-8 mt-2">
+<!-- Hero Section: Intentional Asymmetry -->
+<section class="relative grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+<div class="md:col-span-7 order-2 md:order-1 space-y-4">
+<div class="inline-flex items-center px-4 py-1.5 rounded-full bg-surface-container-highest text-primary font-bold text-xs tracking-widest uppercase">
+                    Technology &amp; Engineering
+                </div>
+<h2 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-on-background leading-none">
+                    Dev Society
+                </h2>
+<div class="flex items-center gap-3">
+<div class="flex -space-x-3">
+<img alt="Member" class="w-10 h-10 rounded-full border-4 border-background" data-alt="close-up portrait of a young male student with glasses and a friendly smile in a bright studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8BTnlLNQl_h3NIwF22cfmIPKoyeUAT49RRL3OuJXICTGKrXuBpJB6dgl0_wQI_X8TKGBHjPlcYpVgVrvrR9dlJvSHsG-BYVIBSRSKXZrLoB1MePhWOwK2KXyPAz3QP7Gd2OCKvK4z4COGOwojQfchTdCF8uzNVgnV44qgtpHyMic24_Qwvub4-Z-M1MztzKSYOckwH_Le5SZHj7SpFuBzJRI_Pc25p9qrndWrcU4GlePj6thy9_eyu9Ie9M1PZHZ1fOAF9paRXUPK"/>
+<img alt="Member" class="w-10 h-10 rounded-full border-4 border-background" data-alt="close-up portrait of a young female student with long hair and professional attire in a bright studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdJ5qif5YAPlLa8ZhK6HjE7ou7M6NL68dXPT2f4Bme8opCDLzNgV4JM_WV6P9_42odg6bnlkBEj-xu_WgX7AGZqiNA0VO2IEP2YhDJrh_nlOn5K9sPNBR_ZjfMfCaoADVNIjrYefyZxXiuJ1uvd8-GBCXNWmgpvRwqX2wgeRnvdWFn1B6sBXERBb4CnSIdNZvY48IqwSYDp0IXoVP4wDmcONI-eqtqX6uZ36MCVr7tw1uL5BcULSETGpjggX38jsnYSxOU5kYTqw94"/>
+<img alt="Member" class="w-10 h-10 rounded-full border-4 border-background" data-alt="close-up portrait of a diverse young man with curly hair smiling in a warm sunlit room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG9sc_xswuttFD8Qw4xYAR2Sts1XIHniLaYdp2ifm1IOMY63X4qVltrmXidQrJoHv55E2ZeQGO1JfcPpTLs33RzZraQuyiIE9_JwCL7KdtrLO8mO-CIWC9v2xFHG5xH9f_Xn4Trw6R_dGiza9oBoIbU4uxkoMNFE3IGVOoq7Lmwxg_Ig19G0P8v99FOF9SFmaK7ErY9MhmSTPANi-M3iR3anxemxNlazp0NTdd0p01kkUSuoNFgQFdfUvOavJHRHNQkMKS1n-OxJsg"/>
+<div class="w-10 h-10 rounded-full border-4 border-background bg-primary-container text-white flex items-center justify-center text-xs font-bold">+125</div>
+</div>
+<span class="text-on-surface-variant font-semibold">128 Active Members</span>
+</div>
+<div class="pt-4 flex flex-col sm:flex-row gap-4">
+<button class="bg-gradient-to-br from-primary-dim to-primary-fixed text-white px-10 py-4 rounded-full font-bold text-lg shadow-lg active:scale-95 transition-all flex items-center justify-center gap-2">
+<span>Join Club</span>
+<span class="material-symbols-outlined">bolt</span>
+</button>
+<button class="bg-surface-container-highest text-on-surface px-10 py-4 rounded-full font-bold text-lg active:scale-95 transition-all">
+                        View Projects
+                    </button>
+</div>
+</div>
+<div class="md:col-span-5 order-1 md:order-2">
+<div class="relative rounded-xl overflow-hidden aspect-[4/5] shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+<img alt="Students Coding" class="absolute inset-0 w-full h-full object-cover" data-alt="group of diverse young university students working together on laptops in a modern glass-walled tech hub at night with warm interior lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp0vx_qqri19YWtE16wDEpuVmAmFeeNszoG4uugHKHd37UFlG4PbAmW8kmTU4mu6BXDJucjiQmMd1rUtIZUHQGcY5B4aH-uyKNKwbnqW4KS5GB29T7dCfyocZ2zuoKmgAEiJEC-SI5POFFP0vaTtzybMWIOAyr6jGPhxYFfpH5VyZGdjDstuJcfeON31kxy-6cVu2BpUkOfR2eYE2pN9OdiAXkYVuvRo7SoX8t84578TCSKd4dANSGe3hoQJUUIKnfWGcBLiOZbRbA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+</div>
+</div>
+</section>
+<!-- Bento Layout: About & Officers -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- About Section -->
+<div class="md:col-span-2 bg-surface-container-low rounded-xl p-8 space-y-6">
+<div>
+<h3 class="text-2xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">info</span> About
+                    </h3>
+<p class="text-lg leading-relaxed text-on-surface-variant">
+                        Building the future through code. Dev Society is the premier hub for student developers. We host weekly <span class="text-primary font-bold">hackathons</span>, technical workshops, and collaborate on large-scale <span class="text-primary font-bold">open source projects</span> that benefit the campus community. Whether you're a seasoned architect or writing your first "Hello World", there's a keyboard waiting for you here.
+                    </p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl">
+<span class="material-symbols-outlined text-primary mb-2">code</span>
+<div class="text-sm font-bold opacity-60">STACK</div>
+<div class="font-bold">Full-Stack focus</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl">
+<span class="material-symbols-outlined text-primary mb-2">event_available</span>
+<div class="text-sm font-bold opacity-60">MEETS</div>
+<div class="font-bold">Every Tuesday</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl">
+<span class="material-symbols-outlined text-primary mb-2">location_on</span>
+<div class="text-sm font-bold opacity-60">LAB</div>
+<div class="font-bold">Tech Wing 402</div>
+</div>
+</div>
+</div>
+<!-- Officers Section -->
+<div class="bg-surface-container-highest rounded-xl p-8">
+<h3 class="text-2xl font-bold mb-6">Club Officers</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<img alt="Officer" class="w-14 h-14 rounded-full bg-surface-container-lowest p-1" data-alt="Portrait of a female student with a bright expression, wearing a hoodie and headphones around her neck in a high-tech lab setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9ZBVxItUJ2sfhVXg3MwMJrA8gqxg628-gfmIqpVz9G8BSNKuRrUM4dArsJzLpr_I6XL9RuDlhiBc3BpRZmTjOVO288LcqW4fB5uZAaUbiezWgfezH2_IfXmrMKW0KiXWvhBYyobyuJtNrrYV15JhWlsSfJFNRWvQ-ePbQnYiaFg5A3wELyL-OnK7qqg1EzaXt83VOfoIRRO4fjemIH2RJyxz-LYTBpEUwJ2_60jfw0Rcc9t83uI1EMF9sgN3WLPFPRnT1U7BIVGzY"/>
+<div>
+<div class="font-bold text-lg">Sarah Jenkins</div>
+<div class="text-sm text-primary font-semibold">President</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<img alt="Officer" class="w-14 h-14 rounded-full bg-surface-container-lowest p-1" data-alt="Portrait of a male student with a focused look, wearing a tech t-shirt in a modern workspace with soft neon accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDhZw6ik4ffNhJGVmLUNtQ8hBiCzEeq-KVzYCNAQnTJdVgsgh4Jt5E9Vt0vg4kibvmPpjm85RGqicvNF5mw4FCWUAeAMjc0pLYwmndjyPBvpGdJOPDuYyv8wcwBzMVe9A7Ky0LLHhx-gnR0s5-F1yE4nz6sxX1WbmfbMD7cOFVAIeTBKSV9tEn5Zpf7Db_eduSx8H6avqiy46dJbRD0BbgLHGpcMQwSPKsWGneMPO-n3LKFNoMep22yjOxj6FM-5jWZwSkTYEnfeej"/>
+<div>
+<div class="font-bold text-lg">Marcus Chen</div>
+<div class="text-sm text-primary font-semibold">Technical Lead</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<img alt="Officer" class="w-14 h-14 rounded-full bg-surface-container-lowest p-1" data-alt="Portrait of a non-binary student with a creative look, smiling in a brightly lit campus library background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuNuDqjXT1C-fsg0OrAEKLiqxKoxI0rNX5nAdF3RvSnC90Akmfs37UWHE2owIYg8TRwtr8CnVExH_LJg9qUrdIklFCJDiImjFMIXGO1fz6jNpGIYTTb_2sA_bhCYNdoBxkLOjr8GyHlkt0W_xQWMhSuZ214Y-I2veXxqy2dRn0nkAWVp5eBT7e5BAJkSHP-BHGxYpwUzaUjhHzDyFgdOmhCYW5XAkVcA9MZRnaGWXiRZwlABatrWyLe8AIGz9O9QAZNP-u0FJVWfBj"/>
+<div>
+<div class="font-bold text-lg">Jordan Taylor</div>
+<div class="text-sm text-primary font-semibold">Operations</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-3 rounded-full border border-primary/20 text-primary font-bold hover:bg-primary/5 transition-colors">
+                    Contact Officers
+                </button>
+</div>
+</section>
+<!-- Upcoming Meetings: List without borders -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h3 class="text-3xl font-extrabold tracking-tight">Upcoming Meetings</h3>
+<button class="text-primary font-bold flex items-center gap-1">
+                    See Calendar <span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Meeting Card 1 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl flex flex-col md:flex-row md:items-center gap-6 transition-all hover:bg-surface-container">
+<div class="flex flex-col items-center justify-center bg-primary-container text-white w-16 h-16 rounded-xl shrink-0">
+<span class="text-xs font-bold uppercase">Oct</span>
+<span class="text-2xl font-black">24</span>
+</div>
+<div class="flex-grow space-y-1">
+<h4 class="text-xl font-bold text-on-background group-hover:text-primary transition-colors">Intro to Rust Programming</h4>
+<div class="flex flex-wrap gap-x-6 gap-y-2 text-on-surface-variant font-medium text-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">schedule</span> 6:00 PM - 8:00 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">location_on</span> Tech Hall B</span>
+</div>
+</div>
+<div class="shrink-0">
+<button class="bg-surface-container-low text-primary px-6 py-2 rounded-full font-bold text-sm hover:bg-primary hover:text-white transition-all">
+                            RSVP
+                        </button>
+</div>
+</div>
+<!-- Meeting Card 2 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl flex flex-col md:flex-row md:items-center gap-6 transition-all hover:bg-surface-container">
+<div class="flex flex-col items-center justify-center bg-surface-container-highest text-on-surface w-16 h-16 rounded-xl shrink-0">
+<span class="text-xs font-bold uppercase">Oct</span>
+<span class="text-2xl font-black">31</span>
+</div>
+<div class="flex-grow space-y-1">
+<h4 class="text-xl font-bold text-on-background group-hover:text-primary transition-colors">Spooky Hack Night</h4>
+<div class="flex flex-wrap gap-x-6 gap-y-2 text-on-surface-variant font-medium text-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">schedule</span> 7:00 PM - 11:00 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">location_on</span> Innovation Lab</span>
+</div>
+</div>
+<div class="shrink-0">
+<button class="bg-surface-container-low text-primary px-6 py-2 rounded-full font-bold text-sm hover:bg-primary hover:text-white transition-all">
+                            RSVP
+                        </button>
+</div>
+</div>
+<!-- Meeting Card 3 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl flex flex-col md:flex-row md:items-center gap-6 transition-all hover:bg-surface-container">
+<div class="flex flex-col items-center justify-center bg-surface-container-highest text-on-surface w-16 h-16 rounded-xl shrink-0">
+<span class="text-xs font-bold uppercase">Nov</span>
+<span class="text-2xl font-black">07</span>
+</div>
+<div class="flex-grow space-y-1">
+<h4 class="text-xl font-bold text-on-background group-hover:text-primary transition-colors">Career Panel: FAANG Engineers</h4>
+<div class="flex flex-wrap gap-x-6 gap-y-2 text-on-surface-variant font-medium text-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">schedule</span> 5:30 PM - 7:30 PM</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">videocam</span> Zoom Link provided</span>
+</div>
+</div>
+<div class="shrink-0">
+<button class="bg-surface-container-low text-primary px-6 py-2 rounded-full font-bold text-sm hover:bg-primary hover:text-white transition-all">
+                            RSVP
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[92%] rounded-full z-50 bg-[#ffd6a5]/80 dark:bg-[#442900]/80 backdrop-blur-xl shadow-[0_12px_24px_0_rgba(68,41,0,0.05)] flex justify-around items-center p-2">
+<a class="flex flex-col items-center justify-center text-[#442900] dark:text-[#fff5ec] px-4 py-2 hover:opacity-90 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#442900] dark:text-[#fff5ec] px-4 py-2 hover:opacity-90 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Events</span>
+</a>
+<!-- Clubs is Active -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#784200] to-[#fd9412] text-white rounded-full px-6 py-2 hover:opacity-90 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Clubs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#442900] dark:text-[#fff5ec] px-4 py-2 hover:opacity-90 transition-opacity active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

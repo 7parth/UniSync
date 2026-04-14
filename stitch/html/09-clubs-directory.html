@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Clubs Directory - UniSync</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#96703d",
+                    "surface-container": "#ffe4c6",
+                    "secondary-fixed": "#e3e2e6",
+                    "on-primary-container": "#482600",
+                    "tertiary": "#6c5a00",
+                    "on-tertiary-container": "#5d4d00",
+                    "primary-fixed": "#fd9412",
+                    "error": "#b02500",
+                    "on-primary": "#fff0e6",
+                    "on-surface-variant": "#785525",
+                    "on-primary-fixed-variant": "#552e00",
+                    "surface-bright": "#fff5ec",
+                    "surface-tint": "#894d00",
+                    "secondary-dim": "#4f4f53",
+                    "on-secondary-fixed": "#3e3f42",
+                    "surface-container-low": "#ffeedd",
+                    "tertiary-container": "#fedb42",
+                    "tertiary-fixed-dim": "#efcd34",
+                    "outline-variant": "#d2a56d",
+                    "primary-container": "#fd9412",
+                    "surface-dim": "#ffcb8b",
+                    "on-error-container": "#520c00",
+                    "on-tertiary-fixed": "#473b00",
+                    "on-secondary-fixed-variant": "#5b5b5f",
+                    "surface-container-highest": "#ffd6a5",
+                    "on-tertiary-fixed-variant": "#685700",
+                    "secondary": "#5b5b5f",
+                    "on-tertiary": "#fff2cc",
+                    "surface-variant": "#ffd6a5",
+                    "on-error": "#ffefec",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-dim": "#5e4f00",
+                    "on-primary-fixed": "#231000",
+                    "surface-container-high": "#ffddb6",
+                    "background": "#fff5ec",
+                    "error-container": "#f95630",
+                    "primary-fixed-dim": "#eb8800",
+                    "tertiary-fixed": "#fedb42",
+                    "on-background": "#442900",
+                    "primary-dim": "#784200",
+                    "inverse-on-surface": "#c0955f",
+                    "primary": "#894d00",
+                    "secondary-container": "#e3e2e6",
+                    "on-secondary": "#f3f2f6",
+                    "on-surface": "#442900",
+                    "surface": "#fff5ec",
+                    "on-secondary-container": "#515155",
+                    "inverse-primary": "#fd9412",
+                    "error-dim": "#b92902",
+                    "secondary-fixed-dim": "#d5d4d8",
+                    "inverse-surface": "#180b00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .tonal-shift-no-borders { border: none !important; }
+        .flat-no-shadows { box-shadow: none !important; }
+        .tonal-layering-no-borders { border: none !important; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#fff5ec] dark:bg-[#1a1108] tonal-shift-no-borders bg-[#ffeedd] dark:bg-[#2a1d0e] flat-no-shadows flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#894d00] dark:text-[#fd9412] hover:bg-[#ffd6a5]/20 transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-2xl font-extrabold text-[#894d00] dark:text-[#fd9412]">UniSync</h1>
+</div>
+<div class="flex items-center gap-3">
+<span class="hidden md:block font-label text-sm font-semibold text-primary">Alex Rivera</span>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden border-2 border-primary-container">
+<img alt="Student Profile" class="w-full h-full object-cover" data-alt="Portrait of a young male university student with a friendly expression in a sunlit outdoor campus setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_tjTtBIQMskNAdwCT_qeQ_bpE02PtZ_CzljOGarDDfcY4q_9-b2K-bLUCre3jhx-VfiaeF56_RpT933TmwDm3M6KT_eKQ1yDdfCGTU6kw6WqbhKMRBFNcCP6e02yvlVfVRgFoOq6mHxkQ65kbjCNOelKmx9RFdRPxGM4X5hnz00PBVDntWslWrB_uTU0fvs7Ei3ejeYJRKb6pqdcfqJkpOvjvyfuX5yRCtLBdv3jFe5fEnKTK-pABw5ftUJbU-BsNQpogIZOTrXcs"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 mt-8">
+<!-- Hero & Search Section -->
+<section class="mb-12">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-8 md:p-12">
+<div class="relative z-10 max-w-2xl">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-primary mb-4">Discover Your Tribe</h2>
+<p class="font-body text-lg text-on-surface-variant mb-8 leading-relaxed">Join over 200+ student-led organizations. From tech enthusiasts to fine arts, find where you belong.</p>
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-primary">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest rounded-xl border-none focus:ring-2 focus:ring-primary/30 transition-all text-on-surface placeholder:text-outline-variant shadow-sm" placeholder="Search clubs, societies, or interests..." type="text"/>
+</div>
+</div>
+<!-- Decorative element -->
+<div class="absolute -right-12 -bottom-12 w-64 h-64 bg-primary-container/10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Categories / Chips -->
+<div class="flex flex-wrap gap-3 mb-10">
+<button class="px-6 py-2 rounded-full bg-gradient-to-br from-primary-dim to-primary-fixed text-white font-semibold text-sm shadow-md">All Clubs</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface font-semibold text-sm hover:bg-surface-container-high transition-colors">Technology</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface font-semibold text-sm hover:bg-surface-container-high transition-colors">Creative Arts</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface font-semibold text-sm hover:bg-surface-container-high transition-colors">Sports</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface font-semibold text-sm hover:bg-surface-container-high transition-colors">Academic</button>
+</div>
+<!-- Clubs Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Grandmasters Club -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+<div class="h-48 overflow-hidden relative">
+<img alt="Chess club" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Intense close-up of a wooden chess board with pieces in focus, soft library lighting in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSCADRaPXPnEtMd5SoVVEnFnOECKkJokhjLXnztR9GXcRod8l5txhnX_6oZGNdhCfzFP6UXMVw3kmovA-IAlRDgx5km05Nee5VbZF8J6fUzUw39PJgLKq6h6_Ngr1MTOClIwMhCLOQgDNqu-GQNbh9H7ySx9Oikir7E3wrE4zuqjqh39rk_VMCZIdG4WtwbooUD23JbE6ZiePZNi_LUhyeMv8TXWqNV6LPhnNxAJ2VWhvzCEZXda5lzR8PMtILMdYxgdgKdVSEPEIn"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="groups">groups</span>
+<span class="text-xs font-bold text-on-surface">124</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline text-xl font-bold text-on-background mb-2">Grandmasters Club</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2">Master the board, join weekly tournaments and strategy workshops for all skill levels.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Strategic Arts</span>
+<button class="px-5 py-2 bg-gradient-to-br from-primary-dim to-primary-fixed text-white rounded-full font-bold text-sm hover:scale-105 active:scale-95 transition-all">Join Club</button>
+</div>
+</div>
+</div>
+<!-- Dev Society -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+<div class="h-48 overflow-hidden relative">
+<img alt="Coding lab" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Atmospheric shot of a modern coding workspace with laptop glow and neon blue and orange ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1L34sHmtAt-h3uHHbnh8wr5mLKhEwoprqizcAfN20E_MCcPMjWKUH_ox04hrypa7D0_XspBm_LVEB5HKgov-U11rOCpRaNELW66bGUwNRCli_5Z7MyxBLCulfUOMYIgISaCxuRv-BoIM5hBq5pPnaLw8bsw5RV-WjNHtFVkd-EO94MV63psMKZa4R1H7LgyFiAhRZSkk7k-xCv113qjD8eQ7lvvD-9nlL8FxH-c14sB8x0SsMvA9Xo9ErLAgyXw1vCO8ysjaafuDg"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="groups">groups</span>
+<span class="text-xs font-bold text-on-surface">450+</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline text-xl font-bold text-on-background mb-2">Dev Society</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2">Building the future through code. Hackathons, workshops, and open source collaboration.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Engineering</span>
+<button class="px-5 py-2 bg-gradient-to-br from-primary-dim to-primary-fixed text-white rounded-full font-bold text-sm hover:scale-105 active:scale-95 transition-all">Join Club</button>
+</div>
+</div>
+</div>
+<!-- Fine Arts Collective -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+<div class="h-48 overflow-hidden relative">
+<img alt="Art studio" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Vibrant art studio with paint splattered canvases, brushes in jars, and warm sunlight streaming through large windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0iZ87dBWdWQZGYx-BeCpUnHOk0411cWPN1ps9xU_CtjLfpO3I8-3IZgO2gUQFC2a6ggQbCetsST0VitxCS_4itvc8vC4IWwz8S9eaa8MHYzkA4LP9SMlKOiAqK8ys5GsTedoViy4zrmp3mZ5D3BA7CdX4pv0q0NEfX1xZ6lVQetfCv-kQI4U4HU0DvPvbwqUQsJ3Ws4RINQX-9DyiflCb7UC4TFa2eARhrVUeiPwzQ3Bfy04L7YlrNQmx0fB0ADr86fzAyfChYN8R"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="groups">groups</span>
+<span class="text-xs font-bold text-on-surface">88</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline text-xl font-bold text-on-background mb-2">Fine Arts Collective</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2">A space for traditional and digital artists to create, critique, and showcase their work.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Creative</span>
+<button class="px-5 py-2 bg-gradient-to-br from-primary-dim to-primary-fixed text-white rounded-full font-bold text-sm hover:scale-105 active:scale-95 transition-all">Join Club</button>
+</div>
+</div>
+</div>
+<!-- Outdoor Explorers (Additional) -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+<div class="h-48 overflow-hidden relative">
+<img alt="Hiking group" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Wide shot of university students hiking a mountain trail with scenic valley views and bright morning sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVp1CIrA5LtQfF3a-jlI1XwvmuSpa6EIAgE8FQp2eNQZic03qPA7zUQ9PAXHhnz-qAnnVBqKujSCfEd2RPiQLvVa-ZSH5jNAMgSm7tVlVJCt2gSoM4icLc3Qo-Ravoku6e4yom2bFIF8wuq5qpgu9fwfvq3mv_E3ux7EHI83J1i7iV1HLnkp8Zc6mHCzUa7lDWmM7EpCUGW1jpP3JG80wR2bfehUIUfif6ALh8wk4sJ-YNaSVoYhAvBMC2AsFl0etiaZkm4owX4zGt"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="groups">groups</span>
+<span class="text-xs font-bold text-on-surface">215</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline text-xl font-bold text-on-background mb-2">Outdoor Explorers</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2">Weekend treks, camping trips, and environmental conservation projects across the region.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Adventure</span>
+<button class="px-5 py-2 bg-gradient-to-br from-primary-dim to-primary-fixed text-white rounded-full font-bold text-sm hover:scale-105 active:scale-95 transition-all">Join Club</button>
+</div>
+</div>
+</div>
+<!-- Culinary Arts -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+<div class="h-48 overflow-hidden relative">
+<img alt="Cooking class" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Gourmet ingredients and hands preparing food on a rustic wooden table with soft focused kitchen background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3NrzV3VQoajpVud9HSdym-cQQ1ulqYYxClesoxOWWBBxiQI7YGZOeSi1lySjWELgd12QhYc8UGo3f0Oj3z1Vnbvy6AGChBRl8_o58DgBErvIfKUSBncUJ-mdHQeVTdwr3Mh7ojkRgO8ihh-yZz1IhjmbmocqgQ0ec_1FAN3qdyzlLc9q9MbT7TuI5iqDUpnk8Oa6h3Va-RVX3ohuDhMLSwQE-WqyiQItP6_ZM7wigbfFYg5kzoiPAPsWirl6wol5UkW4e5fuOy0gb"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="groups">groups</span>
+<span class="text-xs font-bold text-on-surface">62</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline text-xl font-bold text-on-background mb-2">Culinary Arts</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2">Master the art of cooking, from basic skills to gourmet world cuisines.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Lifestyle</span>
+<button class="px-5 py-2 bg-gradient-to-br from-primary-dim to-primary-fixed text-white rounded-full font-bold text-sm hover:scale-105 active:scale-95 transition-all">Join Club</button>
+</div>
+</div>
+</div>
+<!-- Debate Union -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden flex flex-col shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+<div class="h-48 overflow-hidden relative">
+<img alt="Debate podium" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Elegant wooden podium in a grand university hall with soft focus academic setting and warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXuZY_Mohcv5TGSyEuUwG3zFJJu5rm6ITo_OXPuyBqL3xAaHEoQcFgQpuUWVVFSaOsFwlaXMhGWkWWOBOF8uuho7BTwFTp3SqDuvZhgUnAPbGSqPrgbxyxYqKkgvTe0ZiEj2bE4ELIhJMflUqf1CHgaL1wDfHpyXyAd0KtAcVn3fqFmbF3xvcftdkBHyL6Vvh14PJt1cY4Twb-cVE7SYBR1mC-lHU6WGQeBz_bo3h_hV7JnL1KGBLfVoGpE85p2LZRG3xMD216In-c"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="groups">groups</span>
+<span class="text-xs font-bold text-on-surface">112</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline text-xl font-bold text-on-background mb-2">Debate Union</h3>
+<p class="font-body text-sm text-on-surface-variant mb-6 line-clamp-2">Sharp minds, powerful voices. Competitive debating and public speaking workshops.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-xs font-bold uppercase tracking-wider text-outline">Academic</span>
+<button class="px-5 py-2 bg-gradient-to-br from-primary-dim to-primary-fixed text-white rounded-full font-bold text-sm hover:scale-105 active:scale-95 transition-all">Join Club</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-4 left-0 right-0 z-50 flex justify-around items-center px-4">
+<div class="bg-[#ffd6a5]/80 dark:bg-[#442900]/80 backdrop-blur-xl fixed bottom-4 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-full tonal-layering-no-borders shadow-[0_12px_24px_rgba(68,41,0,0.05)] flex justify-around items-center px-4 py-2">
+<a class="flex flex-col items-center justify-center text-[#442900] dark:text-[#ffd6a5] p-3 hover:scale-105 transition-transform active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#442900] dark:text-[#ffd6a5] p-3 hover:scale-105 transition-transform active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide">Events</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#784200] to-[#fd9412] text-white rounded-full p-3 hover:scale-105 transition-transform active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide">Clubs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#442900] dark:text-[#ffd6a5] p-3 hover:scale-105 transition-transform active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

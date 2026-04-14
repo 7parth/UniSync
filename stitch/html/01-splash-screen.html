@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UniSync - Splash</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#ffeedd",
+                    "surface-container": "#ffe4c6",
+                    "on-secondary": "#f3f2f6",
+                    "on-tertiary": "#fff2cc",
+                    "surface-bright": "#fff5ec",
+                    "surface-dim": "#ffcb8b",
+                    "on-primary-fixed-variant": "#552e00",
+                    "on-secondary-container": "#515155",
+                    "secondary": "#5b5b5f",
+                    "on-primary-container": "#482600",
+                    "tertiary-dim": "#5e4f00",
+                    "on-secondary-fixed": "#3e3f42",
+                    "inverse-primary": "#fd9412",
+                    "tertiary-fixed-dim": "#efcd34",
+                    "secondary-fixed-dim": "#d5d4d8",
+                    "primary-fixed": "#fd9412",
+                    "on-error": "#ffefec",
+                    "inverse-surface": "#180b00",
+                    "secondary-container": "#e3e2e6",
+                    "background": "#fff5ec",
+                    "primary-fixed-dim": "#eb8800",
+                    "outline-variant": "#d2a56d",
+                    "error-container": "#f95630",
+                    "outline": "#96703d",
+                    "tertiary-fixed": "#fedb42",
+                    "on-tertiary-fixed": "#473b00",
+                    "secondary-fixed": "#e3e2e6",
+                    "on-secondary-fixed-variant": "#5b5b5f",
+                    "on-primary-fixed": "#231000",
+                    "on-primary": "#fff0e6",
+                    "primary": "#894d00",
+                    "surface": "#fff5ec",
+                    "on-background": "#442900",
+                    "on-surface-variant": "#785525",
+                    "tertiary-container": "#fedb42",
+                    "on-tertiary-container": "#5d4d00",
+                    "surface-container-highest": "#ffd6a5",
+                    "on-error-container": "#520c00",
+                    "primary-dim": "#784200",
+                    "primary-container": "#fd9412",
+                    "on-surface": "#442900",
+                    "secondary-dim": "#4f4f53",
+                    "surface-container-lowest": "#ffffff",
+                    "error-dim": "#b92902",
+                    "error": "#b02500",
+                    "inverse-on-surface": "#c0955f",
+                    "surface-tint": "#894d00",
+                    "surface-variant": "#ffd6a5",
+                    "surface-container-high": "#ffddb6",
+                    "tertiary": "#6c5a00",
+                    "on-tertiary-fixed-variant": "#685700"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-pattern {
+            background-color: #fff5ec;
+            background-image: radial-gradient(#fd9412 0.5px, transparent 0.5px), radial-gradient(#fd9412 0.5px, #fff5ec 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+            opacity: 0.1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col items-center justify-between overflow-hidden">
+<!-- Abstract Background Elements -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+<div class="absolute top-[-10%] right-[-10%] w-[60%] h-[50%] bg-primary-container/20 blur-[100px] rounded-full"></div>
+<div class="absolute bottom-[-5%] left-[-5%] w-[40%] h-[40%] bg-primary/10 blur-[80px] rounded-full"></div>
+<div class="hero-pattern absolute inset-0"></div>
+</div>
+<!-- Main Content Shell -->
+<main class="relative z-10 w-full max-w-lg mx-auto flex-1 flex flex-col items-center px-8 text-center justify-between py-12">
+<!-- Artistic Logo Container -->
+<div class="relative group">
+<!-- Animated Background Glow -->
+<div class="absolute inset-0 bg-primary-container blur-2xl opacity-20 group-hover:opacity-40 transition-opacity duration-700 rounded-full scale-110"></div>
+<!-- Logo Mark -->
+<div class="relative bg-surface-container-lowest p-10 rounded-[3rem] shadow-2xl rotate-[3deg] hover:rotate-0 transition-transform duration-500">
+<div class="w-32 h-32 flex items-center justify-center bg-gradient-to-br from-primary-dim to-primary-container rounded-[2rem] shadow-lg">
+<span class="material-symbols-outlined text-white text-7xl" style="font-variation-settings: 'FILL' 1;">sync</span>
+</div>
+</div>
+</div>
+<!-- Brand Text -->
+<div class="space-y-4">
+<h1 class="text-5xl md:text-6xl font-headline font-black tracking-tighter text-primary">
+                UniSync
+            </h1>
+<p class="text-lg md:text-xl font-medium text-on-surface-variant max-w-[280px] mx-auto leading-relaxed">
+                Your entire campus life, <span class="text-primary-fixed-dim">perfectly harmonized.</span>
+</p>
+</div>
+<!-- Asymmetric Illustration Block -->
+<div class="w-full flex gap-4 items-end justify-center">
+<div class="w-24 h-44 rounded-t-full bg-surface-container-highest overflow-hidden shadow-xl transform transition-transform hover:-translate-y-2">
+<img alt="Campus Architecture" class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="Modern university library architecture with large glass windows and sunlight streaming through in a warm editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPOLmbz-Cr7RYRPFghlCfQ0W_bkTj-Qmu51rurV5f35UN5neZJPZi2D01xMALcwRSvPD7NdXSiCiqNCaV5HMQiN_UCyeBQCHCDgq5ZIrIC2Nkem6yc8DKPLVu--x3_ZPdj4zWGq_7xhVA9a6dgDK7uT0l0nYDpZNHynJRSFDURb2OhrpWywEPI6rJA0IjohWyeb9v81PQpH1x0nonvg2gMyrEq5f7KfZNU2qzi-mtoeP5YTb_zV1VLv-3_zkV3E9JzpYj099Qntsfq"/>
+</div>
+<div class="w-32 h-64 rounded-full bg-primary-container overflow-hidden shadow-2xl transform transition-transform hover:-translate-y-2">
+<img alt="Students Collaboration" class="w-full h-full object-cover opacity-90 mix-blend-overlay" data-alt="Group of diverse university students laughing and working together around a table in a sunlit common area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnqO6Yzjz14n_SLxKSByYdI_9g3EH-SYTy0CPaN6H0l1ekX1Kp9wMhI0KUU7scJEqtqgnh9d8BKPCt1yAAk1oPdHxXJgdX-2ZUuN2MeqhNoFmCKblStUCR4zYKjwA8TMQZUVxXIZxDM8oU6FrGAqpyYYrInRhMEPIBFsddkXlPkPoWJ-TYX514hdOlPuhOBZVu3cvR_rnPC4S6hARM16Lve1vqpccqRtB1msDqYmrdxxohXJjvYELyE0ebPsGUaXL1slCW8QOn9nBA"/>
+</div>
+<div class="w-24 h-44 rounded-t-full bg-surface-container overflow-hidden shadow-lg transform transition-transform hover:-translate-y-2">
+<img alt="Campus Garden" class="w-full h-full object-cover opacity-70 mix-blend-multiply" data-alt="Lush green university campus quad at golden hour with students walking between historic brick buildings" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjLGWe9uzBgYHs9HkUGFtMxpPlfD-CAIwYcY7hb4J0myziGV4O50oElimackHKueaFZqyqQsyIU2NuL40GAfuRi-qK7MMyyFdf70WCJ5th1FDFc7OlblSIl6FCZzTgEPlFo3TXKk0SSOl4ik7PC1a_58jKkcAeAR6hqVyPjXjp-QMpo2EJ__sWdUjZ1_m4rg5BJJDGJGXvTVH3d96HSyv7S552REoZ4tWXMdGoPVvLHfPaHBbALqbbQEF5pObjwVNTKyvwKPNHsIDg"/>
+</div>
+</div>
+</main>
+<!-- Footer Action -->
+<footer class="relative z-10 w-full max-w-lg px-8 pb-16">
+<div class="flex flex-col gap-4">
+<button class="w-full py-5 px-8 rounded-full bg-gradient-to-r from-primary-dim to-primary-container text-white font-headline font-bold text-lg shadow-[0_12px_24px_0_rgba(137,77,0,0.3)] hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-3">
+                Get Started
+                <span class="material-symbols-outlined text-2xl">arrow_forward</span>
+</button>
+<p class="text-center text-sm font-medium text-on-surface-variant/60 tracking-wide">
+                Version 2.4.0 • Built for Future Leaders
+            </p>
+</div>
+</footer>
+<!-- Decorative Top Element -->
+<div class="fixed top-0 left-0 w-full h-2 bg-gradient-to-r from-primary-dim via-primary-container to-tertiary-fixed opacity-60"></div>
+</body></html>

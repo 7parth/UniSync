@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Spring Festival Confirmation - UniSync</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-dim": "#b92902",
+                    "surface-dim": "#ffcb8b",
+                    "outline": "#96703d",
+                    "inverse-on-surface": "#c0955f",
+                    "surface-container-low": "#ffeedd",
+                    "on-secondary-fixed-variant": "#5b5b5f",
+                    "surface-tint": "#894d00",
+                    "primary-dim": "#784200",
+                    "primary": "#894d00",
+                    "on-error-container": "#520c00",
+                    "primary-container": "#fd9412",
+                    "inverse-primary": "#fd9412",
+                    "secondary": "#5b5b5f",
+                    "surface-container-high": "#ffddb6",
+                    "on-secondary-container": "#515155",
+                    "on-tertiary-fixed-variant": "#685700",
+                    "on-tertiary-fixed": "#473b00",
+                    "primary-fixed": "#fd9412",
+                    "on-background": "#442900",
+                    "secondary-dim": "#4f4f53",
+                    "on-secondary-fixed": "#3e3f42",
+                    "inverse-surface": "#180b00",
+                    "tertiary-container": "#fedb42",
+                    "tertiary-fixed": "#fedb42",
+                    "on-primary-container": "#482600",
+                    "secondary-fixed-dim": "#d5d4d8",
+                    "secondary-fixed": "#e3e2e6",
+                    "on-tertiary": "#fff2cc",
+                    "on-tertiary-container": "#5d4d00",
+                    "surface-container": "#ffe4c6",
+                    "tertiary-dim": "#5e4f00",
+                    "surface-container-highest": "#ffd6a5",
+                    "on-secondary": "#f3f2e6",
+                    "on-primary-fixed": "#231000",
+                    "secondary-container": "#e3e2e6",
+                    "on-error": "#ffefec",
+                    "surface-bright": "#fff5ec",
+                    "primary-fixed-dim": "#eb8800",
+                    "outline-variant": "#d2a56d",
+                    "on-primary": "#fff0e6",
+                    "tertiary-fixed-dim": "#efcd34",
+                    "error": "#b02500",
+                    "on-surface-variant": "#785525",
+                    "surface": "#fff5ec",
+                    "on-surface": "#442900",
+                    "error-container": "#f95630",
+                    "tertiary": "#6c5a00",
+                    "background": "#fff5ec",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#ffd6a5",
+                    "on-primary-fixed-variant": "#552e00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+<!-- TopAppBar Section -->
+<header class="w-full top-0 sticky z-50 bg-[#fff5ec] flex items-center justify-between px-6 py-4 tonal-shift-no-borders flat-no-shadows">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 hover:opacity-80 transition-opacity text-[#894d00]">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-xl font-extrabold text-[#894d00] font-headline tracking-tight">UniSync</h1>
+</div>
+<div class="flex items-center">
+<button class="active:scale-95 duration-200 hover:opacity-80 transition-opacity text-[#894d00]">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center px-6 py-8 max-w-2xl mx-auto w-full">
+<!-- Success State Header -->
+<div class="flex flex-col items-center text-center mb-10">
+<div class="w-20 h-20 rounded-full bg-gradient-to-br from-[#784200] to-[#fd9412] flex items-center justify-center mb-6 shadow-[0_12px_24px_0_rgba(137,77,0,0.2)]">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="font-headline font-extrabold text-4xl text-on-background tracking-tight mb-2">You're Registered!</h2>
+<p class="text-on-surface-variant font-medium">Your spot for Annual Spring Festival is confirmed.</p>
+</div>
+<!-- Ticket Bento Card -->
+<div class="w-full bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-[0_12px_48px_0_rgba(68,41,0,0.08)] flex flex-col md:flex-row relative">
+<!-- Event Visual Bleed -->
+<div class="w-full md:w-1/3 relative h-48 md:h-auto overflow-hidden">
+<img alt="Vibrant spring festival crowd" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJK54Q_EgTgBpwTbX7m_Rnaa3mhwGcgRPIV-F_U3SRKOlXl50RaGLkauUJam0xv5-V349LJhacx137yMD6yZjQ1n6JPhnCo94kVa-qMlaZNaHLQ67a8Op7mhE2znd5pnnvFu5vNWLtiMNmMG6BzZT9JCph5squCcD6Z9f4yrGOq6TrtTHK_9x3ioImzDupgVdfI7DEJwTnYJLmoFClYgfRL2cw-N-nWmI_vS2RfjKMORQM0HZa1E_4GfHV9MHib9RTUe0EkVnloE65"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-6 text-white">
+<span class="text-[10px] uppercase tracking-[0.2em] font-bold opacity-80">Access Pass</span>
+<p class="text-lg font-bold font-headline leading-tight">General Entry</p>
+</div>
+</div>
+<!-- Content Area -->
+<div class="flex-grow p-8 bg-surface-container-lowest">
+<div class="flex flex-col h-full">
+<!-- Event Details -->
+<div class="mb-8">
+<h3 class="text-2xl font-extrabold font-headline text-on-surface mb-6 tracking-tight">Annual Spring Festival</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant/60">Date &amp; Time</p>
+<p class="font-bold text-on-surface">Oct 24, 2024 • 2:00 PM</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant/60">Venue</p>
+<p class="font-bold text-on-surface">Central Park</p>
+</div>
+</div>
+</div>
+</div>
+<!-- QR Section -->
+<div class="mt-auto flex flex-col items-center pt-8 border-t-2 border-dashed border-surface-container">
+<div class="p-6 bg-white rounded-3xl shadow-inner mb-4 relative">
+<img alt="QR Code for Event Entry" class="w-36 h-36 opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiNhFlLyWJUDD7XTMW8kAMftebjdKzvgJ_xYu_H4ZUTFtQXLYh_CpPbuGP2zxXC6VctrjPh0cA0RVTK0R2fhobdnIRARS62ugo4ilMp0RxdMo5T_UYv3Ngj26rHEKVGL2E5Yk4HWmlQ86M3-PDJLce3tGM5fNtsOS_Hs2Wrlah8c4MUhslKQE3fqt2m37d1_bMlopY6zwR-lHrlNFGQO2YpUVQS0OmiZxmxaM5XC4gJS4ifKBMVG7w1i6ORU1fk5ix3HRU5xrnfSa9"/>
+<!-- Artistic corner accents -->
+<div class="absolute top-4 left-4 w-4 h-4 border-t-4 border-l-4 border-primary rounded-tl-lg"></div>
+<div class="absolute top-4 right-4 w-4 h-4 border-t-4 border-r-4 border-primary rounded-tr-lg"></div>
+<div class="absolute bottom-4 left-4 w-4 h-4 border-b-4 border-l-4 border-primary rounded-bl-lg"></div>
+<div class="absolute bottom-4 right-4 w-4 h-4 border-b-4 border-r-4 border-primary rounded-br-lg"></div>
+</div>
+<p class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-on-surface-variant/50">Ticket ID: SF-2024-8912</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="w-full mt-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+<button class="w-full h-16 rounded-full bg-gradient-to-r from-[#784200] to-[#fd9412] text-white font-headline font-bold flex items-center justify-center gap-3 active:scale-95 transition-all shadow-lg shadow-[#894d00]/20">
+<span class="material-symbols-outlined">download</span>
+                Save Ticket to Phone
+            </button>
+<button class="w-full h-16 rounded-full bg-surface-container-highest text-on-surface font-headline font-bold flex items-center justify-center gap-3 active:scale-95 transition-all">
+<span class="material-symbols-outlined">event</span>
+                Add to Calendar
+            </button>
+</div>
+<!-- Confirmation Note -->
+<p class="mt-12 text-center text-sm text-on-surface-variant font-medium max-w-sm">
+            A confirmation email has been sent to your university inbox. Please present the QR code at the entrance.
+        </p>
+</main>
+<!-- Return to Dashboard Section -->
+<div class="mt-auto mb-8 px-6 flex justify-center">
+<button class="flex items-center gap-2 text-primary font-bold font-headline hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined">dashboard</span>
+            Return to Dashboard
+        </button>
+</div>
+</body></html>
